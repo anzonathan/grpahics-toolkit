@@ -31,10 +31,3 @@ if __name__ == "__main__":
     binarize_image("input.png", "output_bw.png", threshold=128)
 
 
-echo "# grpahics-toolkit" >> README.md
-git init
-git add .
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/anzonathan/grpahics-toolkit.git
-git push -u origin main
